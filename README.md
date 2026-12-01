@@ -5,9 +5,9 @@
     - a cool goal: 66% done
     - a great goal: 100% done 
 
-# Progress - 0% 
+# Progress - 4% 
 
-- [ ] day 1
+- [X] day 1
 - [ ] day 2
 - [ ] day 3
 - [ ] day 4

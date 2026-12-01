@@ -1,8 +1,4 @@
-from advent_of_code_2026.day1.main import solve
-
-
-def test_ping():
-    assert 1 == 1
+from advent_of_code_2026.day1.part1 import solve
 
 
 def test_solve():
