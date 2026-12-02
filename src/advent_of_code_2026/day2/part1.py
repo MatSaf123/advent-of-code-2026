@@ -1,7 +1,8 @@
 import os
 from pathlib import Path
 
-WAYPOINTS = ['r', 'o', 'y', 'g', 'b', 'v']
+WAYPOINTS = ["r", "o", "y", "g", "b", "v"]
+
 
 def solve(program: str | None = None) -> int:
 
@@ -12,11 +13,11 @@ def solve(program: str | None = None) -> int:
 
     i = 0
     for idx, c in enumerate(program):
-        found = False 
+        found = False
         # NOTE: Start by doing a step, not by checking where we are
         while not found:
-            i+=1
-            wp = WAYPOINTS[i%6]
+            i += 1
+            wp = WAYPOINTS[i % 6]
             if wp == c:
                 found = True
 
@@ -26,4 +27,5 @@ def solve(program: str | None = None) -> int:
 
     return result
 
-solve() 
+
+solve()

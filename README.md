@@ -7,10 +7,10 @@
 
 # Progress
 
-Percentage: 4%
+Percentage: 8%
 
 - [X] day 1
-- [ ] day 2
+- [X] day 2
 - [ ] day 3
 - [ ] day 4
 - [ ] day 5
