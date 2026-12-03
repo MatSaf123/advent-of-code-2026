@@ -1,4 +1,4 @@
-from advent_of_code_2026.day2.part2 import solve, rearrange, get_furthest_waypoint_idx
+from advent_of_code_2026.day2.part2 import get_furthest_waypoint_idx, rearrange, solve
 
 
 def test_get_furthest_waypoint():
