@@ -2,5 +2,5 @@
 
 
 def test_solve():
-    assert True # TODO: Remove
+    assert True  # TODO: Remove
     # assert solve(TODO) == TODO
