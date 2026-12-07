@@ -1,25 +1,11 @@
 import os
+from math import sqrt
 from pathlib import Path
 
 
-def check_for_squares(x: int, y: int, lines: list[str]) -> int:
-    if lines[y][x] != "#":
-        raise ValueError(f"Expected # at {x=}{y=}")
-
-    map_size = len(lines)
-    max_available_side = min(map_size - y, map_size - x)
-    count = 0
-    for i in range(1, max_available_side):
-        right = lines[y][x + i]
-        bottom = lines[y + i][x]
-        diag = lines[y + i][x + i]
-        if right == "#" and bottom == "#" and diag == "#":
-            count += 1
-
-    return count
-
-
 def solve(input: str | None = None) -> int:
+
+    # Read input
 
     if input is None:
         path = Path(os.path.dirname(__file__), "input.txt")
@@ -32,13 +18,32 @@ def solve(input: str | None = None) -> int:
     if len(lines) != len(lines[0]):
         raise ValueError("sides must be of equal length, it's supposed to be a square")
 
-    sum = 0
-    for y_idx, l in enumerate(lines):
-        for x_idx, c in enumerate(l):
-            if c == "#":
-                sum += check_for_squares(x_idx, y_idx, lines)
+    corner_pairs: set[tuple[tuple[int, int], tuple[int, int]]] = set()
 
-    result = sum
+    for y in range(len(lines)):
+        for x in range(len(lines)):
+            c = lines[y][x]
+            if c == "#":
+                # Go over only the remaining chars in this row. This way corner pairs wont repeat
+                for i in range(x + 1, len(lines)):
+                    if lines[y][i] == "#":
+                        corner_pairs.add(((x, y), (i, y)))
+
+    count = 0
+    map_len = len(lines)
+    for pair in corner_pairs:
+        p1, p2 = pair
+        x1, y1 = p1
+        x2, y2 = p2
+        a = int(sqrt((x2 - x1) ** 2 - (y2 - y1) ** 2))
+
+        if y1 + a >= map_len or y2 + a >= map_len:
+            continue
+
+        if lines[y1 + a][x1] == "#" and lines[y2 + a][x2] == "#":
+            count += 1
+
+    result = count
 
     print(result)
 
