@@ -7,12 +7,12 @@
 
 # Progress
 
-Percentage: 10% (5/48)
+Percentage: 14% (7/48)
 
 - [X] [X] day 1
 - [X] [X] day 2
 - [X] [ ] day 3
-- [ ] [ ] day 4
+- [X] [X] day 4
 - [ ] [ ] day 5
 - [ ] [ ] day 6
 - [ ] [ ] day 7
