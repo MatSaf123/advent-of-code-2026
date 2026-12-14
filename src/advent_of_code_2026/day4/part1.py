@@ -42,7 +42,7 @@ def check_instruction_len(barcode: str, il: int) -> bool:
 def get_instruction_len(barcode: str) -> int:
     # Try out all possible instruction lens
     start = 1
-    end = len(barcode) + 1 # End not inclusive
+    end = len(barcode) + 1  # End not inclusive
     for l in range(start, end):
         result = check_instruction_len(barcode, l)
         if result:
