@@ -16,4 +16,5 @@ def solve(input: str | None = None) -> int:
     return result
 
 
-solve()
+if __name__ == "__main__":
+    solve()
