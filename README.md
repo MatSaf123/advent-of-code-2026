@@ -1,9 +1,10 @@
 # AOC 2026
 
 - my solutions for https://adventofcode.com/
-- minimal goal: 33% of aoc the tasks done
-    - a cool goal: 66% done
-    - a great goal: 100% done 
+- goals:
+    - minimal goal: 33% of aoc the tasks done - ✅
+    - a cool goal: 66% done - ❌
+    - a great goal: 100% done ❌
 
 # Progress
 
