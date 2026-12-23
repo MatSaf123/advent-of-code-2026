@@ -7,29 +7,77 @@
 
 # Progress
 
-Percentage: 16% (8/48)
+Percentage: 19% (8/48)
 
-- [X] [X] day 1
-- [X] [X] day 2
-- [X] [ ] day 3
-- [X] [X] day 4
-- [X] [ ] day 5
-- [ ] [ ] day 6
-- [ ] [ ] day 7
-- [ ] [ ] day 8
-- [ ] [ ] day 9
-- [ ] [ ] day 10
-- [ ] [ ] day 11
-- [ ] [ ] day 12
-- [ ] [ ] day 13
-- [ ] [ ] day 14 
-- [ ] [ ] day 15
-- [ ] [ ] day 16
-- [ ] [ ] day 17
-- [ ] [ ] day 18
-- [ ] [ ] day 19
-- [ ] [ ] day 20
-- [ ] [ ] day 21 
-- [ ] [ ] day 22 
-- [ ] [ ] day 23 
-- [ ] [ ] day 24 
+- day 1 
+    - [x] part 1
+    - [x] part 2
+- day 2 
+    - [x] part 1
+    - [x] part 2
+- day 3 
+    - [x] part 1
+    - [ ] part 2
+- day 4 
+    - [x] part 1
+    - [x] part 2
+- day 5 
+    - [x] part 1
+    - [ ] part 2
+- day 6 
+    - [ ] part 1
+    - [ ] part 2
+- day 7 
+    - [x] part 1
+    - [ ] part 2
+- day 8 
+    - [ ] part 1
+    - [ ] part 2
+- day 9
+    - [ ] part 1
+    - [ ] part 2
+- day 10 
+    - [ ] part 1
+    - [ ] part 2
+- day 11 
+    - [ ] part 1
+    - [ ] part 2
+- day 12 
+    - [ ] part 1
+    - [ ] part 2
+- day 13 
+    - [ ] part 1
+    - [ ] part 2
+- day 14 
+    - [ ] part 1
+    - [ ] part 2
+- day 15 
+    - [ ] part 1
+    - [ ] part 2
+- day 16
+    - [ ] part 1
+    - [ ] part 2
+- day 17
+    - [ ] part 1
+    - [ ] part 2
+- day 18
+    - [ ] part 1
+    - [ ] part 2
+- day 19
+    - [ ] part 1
+    - [ ] part 2
+- day 20
+    - [ ] part 1
+    - [ ] part 2
+- day 21
+    - [ ] part 1
+    - [ ] part 2
+- day 22
+    - [ ] part 1
+    - [ ] part 2
+- day 23
+    - [ ] part 1
+    - [ ] part 2
+- day 24
+    - [ ] part 1
+    - [ ] part 2
