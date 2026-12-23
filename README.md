@@ -7,7 +7,7 @@
 
 # Progress
 
-Percentage: 19% (8/48)
+Percentage: 33% (8/24)
 
 - day 1 
     - [x] part 1
@@ -43,41 +43,5 @@ Percentage: 19% (8/48)
     - [ ] part 1
     - [ ] part 2
 - day 12 
-    - [ ] part 1
-    - [ ] part 2
-- day 13 
-    - [ ] part 1
-    - [ ] part 2
-- day 14 
-    - [ ] part 1
-    - [ ] part 2
-- day 15 
-    - [ ] part 1
-    - [ ] part 2
-- day 16
-    - [ ] part 1
-    - [ ] part 2
-- day 17
-    - [ ] part 1
-    - [ ] part 2
-- day 18
-    - [ ] part 1
-    - [ ] part 2
-- day 19
-    - [ ] part 1
-    - [ ] part 2
-- day 20
-    - [ ] part 1
-    - [ ] part 2
-- day 21
-    - [ ] part 1
-    - [ ] part 2
-- day 22
-    - [ ] part 1
-    - [ ] part 2
-- day 23
-    - [ ] part 1
-    - [ ] part 2
-- day 24
     - [ ] part 1
     - [ ] part 2
